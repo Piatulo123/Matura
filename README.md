@@ -1,16 +1,22 @@
 # Matematyka bez chaosu — landing page
 
-Statyczna, responsywna strona sprzedażowa jednego e-booka PDF.
+Responsywna strona sprzedażowa jednego e-booka PDF, przygotowana jako statyczny projekt HTML/CSS/JS.
 
-## Publikacja
-- Netlify: opublikuj katalog główny repozytorium.
-- GitHub Pages: Settings → Pages → Deploy from branch → main → /(root).
+## Uruchomienie
+Otwórz `index.html` w przeglądarce lub opublikuj cały katalog na Netlify / GitHub Pages.
 
-## Przed uruchomieniem sprzedaży
-1. Uzupełnij cenę.
-2. Podmień link przycisku „Link do zakupu” na adres koszyka Naffy/Easycart.
+## Przed publikacją — wymagane uzupełnienia
+1. W `index.html` wpisz prawdziwą cenę.
+2. Zmień `href` przycisku `#buy` na link do produktu/koszyka Naffy, Easycart lub innej platformy.
 3. Uzupełnij dane sprzedawcy, kontakt, regulamin, politykę prywatności i informacje konsumenckie.
-4. Skonfiguruj automatyczną dostawę pełnego PDF w platformie płatniczej. Pełny plik PDF nie jest przechowywany w tym repozytorium.
-5. Sprawdź aktualne wymagania CKE dla właściwego rocznika.
+4. Skonfiguruj automatyczną dostawę pełnego PDF po płatności w platformie sprzedażowej. Pełny PDF nie znajduje się w projekcie.
+5. Zweryfikuj finalne warunki sprzedaży i aktualne wytyczne CKE.
 
-Pełniejsza paczka strony z mockupem graficznym i podglądami stron PDF jest przygotowana oddzielnie jako ZIP.
+## Zawartość
+- `index.html` — kompletna strona, style i skrypty.
+- `assets/mockup-matematyka.png` — wygenerowany mockup produktu.
+- `assets/podglad-*.webp` — wybrane podglądy kart pracy z e-booka (nie pełny PDF).
+
+## Deploy
+Netlify: przeciągnij katalog projektu do panelu Netlify lub połącz repozytorium.
+GitHub Pages: ustaw źródło publikacji na branch `main`, folder `/root`.
