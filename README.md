@@ -2,33 +2,28 @@
 
 Responsywna strona sprzedażowa jednego e-booka PDF, przygotowana jako statyczny projekt HTML/CSS/JS.
 
+## Aktualna konfiguracja
+- Cena wyświetlana na stronie: **39,99 zł**.
+- Wszystkie przyciski zakupowe kierują do: https://www.naffy.io/piatulo
+- Zdjęcie w sekcji problemu jest ładowane z Unsplash.
+- Mockup okładki i podglądy kart pracy są tworzone w HTML/CSS, więc nie wymagają dodatkowych plików graficznych.
+- Pełny PDF nie jest umieszczony w publicznych plikach strony.
+
 ## Uruchomienie lokalne
-Otwórz `index.html` w przeglądarce lub opublikuj katalog główny na Netlify.
+Otwórz `index.html` w przeglądarce.
 
 ## Publikacja na Netlify
 - Build command: pozostaw puste.
 - Publish directory: `.` (katalog główny).
-- Plik `netlify.toml` zawiera już `publish = "."`.
-- Po połączeniu repozytorium z Netlify wdrożenia będą uruchamiać się automatycznie po pushu na skonfigurowaną gałąź (domyślnie `main`).
+- Plik `netlify.toml` zawiera `publish = "."`.
+- Po połączeniu repozytorium z Netlify wdrożenia będą uruchamiać się automatycznie po pushu na skonfigurowaną gałąź.
 
-## Przed publikacją — wymagane uzupełnienia
-1. W `index.html` wpisz prawdziwą cenę.
-2. Zmień adres przycisku zakupu na link do produktu/koszyka Naffy, Easycart lub innej platformy.
-3. Uzupełnij dane sprzedawcy, kontakt, regulamin, politykę prywatności i informacje konsumenckie.
-4. Skonfiguruj automatyczną dostawę pełnego PDF po płatności w platformie sprzedażowej. Pełny PDF nie powinien znajdować się w publicznym repozytorium.
-5. Zweryfikuj finalne warunki sprzedaży i aktualne wytyczne CKE.
-
-## Grafiki
-Strona odwołuje się do następujących plików, które należy umieścić w repozytorium w katalogu `assets/`:
-- `assets/mockup-matematyka.png`
-- `assets/podglad-dziennik-bledow.webp`
-- `assets/podglad-plan-tygodnia.webp`
-- `assets/podglad-checklista.webp`
-- `assets/podglad-wzory.webp`
-
-Pliki graficzne są dołączone do paczki projektu `matematyka-bez-chaosu-strona.zip`. W bieżącej sesji mogę aktualizować pliki tekstowe GitHub, ale nie mam dostępnej operacji przesłania binarnych plików graficznych do repozytorium. Dopóki katalog `assets/` nie zostanie dodany, grafiki na stronie nie będą się wyświetlać.
+## Przed rozpoczęciem sprzedaży
+1. Sprawdź, czy pod linkiem Naffy znajduje się właściwa oferta za 39,99 zł.
+2. Upewnij się, że Naffy dostarcza pełny PDF po opłaceniu zamówienia.
+3. Uzupełnij dane sprzedawcy, kontakt, regulamin, politykę prywatności i informacje wymagane przy sprzedaży treści cyfrowych.
+4. Sprawdź warunki sprzedaży oraz aktualne wytyczne CKE.
 
 ## Struktura
 - `index.html` — kompletna strona, style i skrypty.
 - `netlify.toml` — konfiguracja publikacji statycznej.
-- `assets/` — grafiki strony (do dodania z paczki ZIP).
